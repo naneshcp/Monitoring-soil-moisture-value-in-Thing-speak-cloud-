@@ -89,8 +89,8 @@ Prototype and build IoT systems without setting up servers or developing web sof
 #include "ThingSpeak.h"
 #define Soil_Moisture 34
 
-char ssid[]="AR";
-char pass[]="12345678";
+char ssid[]="Nanesh's hotspot";
+char pass[]="hahahaha";
 
 WiFiClient client;
 
